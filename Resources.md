@@ -10,6 +10,20 @@
 
 * https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
 
+### Implementations
+
+* [Firefox](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket)
+  * Implements `client`
+
+* [ws](https://github.com/websockets/ws)
+  * Implements `client`, `server`
+
+* [socket.io](http://socket.io/)
+  * Implements `client`, `server`
+
+* [SignalR](https://www.asp.net/signalr)
+  * Implements `client`, `server`
+
 ### Can websockets be used outside the web browser?
 
 * http://stackoverflow.com/questions/4199228/are-there-any-good-reasons-to-use-websockets-outside-the-browser
