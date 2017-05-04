@@ -6,9 +6,9 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 
 So we can go ahead and read the protocol specification.
 
-One may ask: Why should we bother to read the spec?
+One may ask - Why should we bother to read the spec?
 
-I think that is a great question.
+And I think that is a great question.
 
 We want to "use" something. We want to be "users".
 
