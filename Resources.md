@@ -1,3 +1,7 @@
+### Known Issues and Best Practices for the Use of Long Polling and Streaming in Bidirectional HTTP
+
+* https://tools.ietf.org/html/rfc6202
+
 ### WebSockets : RFC 6455
 
 * https://tools.ietf.org/rfc/rfc6455.txt
@@ -5,6 +9,10 @@
 ### WebSocket Client API Specification
 
 * https://www.w3.org/TR/websockets/
+
+### WebIDL
+
+* https://heycam.github.io/webidl/
 
 ### MDN
 
